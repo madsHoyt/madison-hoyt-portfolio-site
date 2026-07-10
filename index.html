@@ -1,103 +1,140 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio Madison Hoyt</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;800;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Design Projects Portfolio home">
-        <span class="brand-mark"></span>
-        <span>Portfolio</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav id="siteNav" aria-label="Portfolio sections">
-        <a href="#projects">Projects</a>
-      </nav>
-    </header>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Portfolio Madison Hoyt</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;800;900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./styles.css" />
+        <link rel="icon" type="image/png" href="./assets/site-icon.png" />
+    </head>
+    <body>
+        <header class="site-header">
+            <a
+                class="brand"
+                href="#top"
+                aria-label="Design Projects Portfolio home"
+            >
+                <span class="brand-mark"></span>
+                <span>Portfolio</span>
+            </a>
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="siteNav"
+                aria-label="Open menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="siteNav" aria-label="Portfolio sections">
+                <a href="#projects">Projects</a>
+            </nav>
+        </header>
 
-    <main id="top">
-      <section class="intro" aria-labelledby="intro-title">
-        <div class="intro-copy">
-          <p class="eyebrow">Selected design work</p>
-          <h1 id="intro-title">Portfolio <span>by Madison Hoyt</span></h1>
-          <p class="intro-text">
-            Master's in Information Systems Management with a passion for creating thoughtful digital experiences.
-          </p>
-        </div>
-        <aside class="spotlight" aria-label="Design skills">
-          <div>
-            <span class="metric">User Experience</span>
-            <span class="label">Focus</span>
-          </div>
-          <div>
-            <span class="metric">HTML &amp; CSS</span>
-            <span class="label">Fluency</span>
-          </div>
-          <div>
-            <span class="metric">Responsive Design</span>
-            <span class="label">Mindset</span>
-          </div>
-        </aside>
-      </section>
+        <main id="top">
+            <section class="intro" aria-labelledby="intro-title">
+                <div class="intro-copy">
+                    <p class="eyebrow">Selected design work</p>
+                    <h1 id="intro-title">
+                        Portfolio <span>by Madison Hoyt</span>
+                    </h1>
+                    <p class="intro-text">
+                        Master's in Information Systems Management with a
+                        passion for creating thoughtful digital experiences.
+                    </p>
+                </div>
+                <aside class="spotlight" aria-label="Design skills">
+                    <div>
+                        <span class="metric">User Experience</span>
+                        <span class="label">Focus</span>
+                    </div>
+                    <div>
+                        <span class="metric">HTML &amp; CSS</span>
+                        <span class="label">Fluency</span>
+                    </div>
+                    <div>
+                        <span class="metric">Responsive Design</span>
+                        <span class="label">Mindset</span>
+                    </div>
+                </aside>
+            </section>
 
-      <section class="projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="eyebrow">Project index</p>
-          <h2 id="projects-title">Projects</h2>
-        </div>
+            <section
+                class="projects-section"
+                id="projects"
+                aria-labelledby="projects-title"
+            >
+                <div class="section-heading">
+                    <p class="eyebrow">Project index</p>
+                    <h2 id="projects-title">Projects</h2>
+                </div>
 
-        <div class="project-grid" id="projectGrid"></div>
-      </section>
+                <div class="project-grid" id="projectGrid"></div>
+            </section>
+        </main>
 
-    </main>
+        <dialog class="project-dialog" id="projectDialog">
+            <button
+                class="close-button"
+                type="button"
+                aria-label="Close project details"
+            >
+                ×
+            </button>
+            <img id="dialogImage" src="" alt="" />
+            <div class="dialog-content">
+                <p class="eyebrow" id="dialogType"></p>
+                <h2 id="dialogTitle"></h2>
+                <p id="dialogDescription"></p>
+                <a
+                    class="project-link"
+                    id="dialogLink"
+                    href="#"
+                    target="_blank"
+                    rel="noreferrer"
+                    >View live project</a
+                >
+                <div class="project-embed" id="dialogEmbed" hidden></div>
+                <dl>
+                    <div>
+                        <dt>Role</dt>
+                        <dd id="dialogRole"></dd>
+                    </div>
+                    <div>
+                        <dt>Focus</dt>
+                        <dd id="dialogFocus"></dd>
+                    </div>
+                    <div>
+                        <dt>Year</dt>
+                        <dd id="dialogYear"></dd>
+                    </div>
+                </dl>
+                <section
+                    class="process-gallery"
+                    id="dialogProcessSection"
+                    hidden
+                >
+                    <div class="process-gallery-heading">
+                        <p class="eyebrow">Sketches & process</p>
+                        <h3>Thinking in progress</h3>
+                    </div>
+                    <p id="dialogProcessNote"></p>
+                    <div
+                        class="process-gallery-grid"
+                        id="dialogProcessGrid"
+                    ></div>
+                </section>
+            </div>
+        </dialog>
 
-    <dialog class="project-dialog" id="projectDialog">
-      <button class="close-button" type="button" aria-label="Close project details">×</button>
-      <img id="dialogImage" src="" alt="" />
-      <div class="dialog-content">
-        <p class="eyebrow" id="dialogType"></p>
-        <h2 id="dialogTitle"></h2>
-        <p id="dialogDescription"></p>
-        <a class="project-link" id="dialogLink" href="#" target="_blank" rel="noreferrer">View live project</a>
-        <div class="project-embed" id="dialogEmbed" hidden></div>
-        <dl>
-          <div>
-            <dt>Role</dt>
-            <dd id="dialogRole"></dd>
-          </div>
-          <div>
-            <dt>Focus</dt>
-            <dd id="dialogFocus"></dd>
-          </div>
-          <div>
-            <dt>Year</dt>
-            <dd id="dialogYear"></dd>
-          </div>
-        </dl>
-        <section class="process-gallery" id="dialogProcessSection" hidden>
-          <div class="process-gallery-heading">
-            <p class="eyebrow">Sketches & process</p>
-            <h3>Thinking in progress</h3>
-          </div>
-          <p id="dialogProcessNote"></p>
-          <div class="process-gallery-grid" id="dialogProcessGrid"></div>
-        </section>
-      </div>
-    </dialog>
-
-    <script src="./script.js"></script>
-  </body>
+        <script src="./script.js"></script>
+    </body>
 </html>
