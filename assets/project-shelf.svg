@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Studio Shelf packaging preview</title>
+  <desc id="desc">A packaging system with bottles, boxes, and labels in the portfolio palette.</desc>
+  <rect width="1200" height="900" fill="#d0d996"/>
+  <path d="M0 190h1200v520H0z" fill="#fad2e1"/>
+  <g stroke="#770523" stroke-width="16">
+    <rect x="128" y="314" width="260" height="418" fill="#d81a67"/>
+    <rect x="470" y="228" width="260" height="504" fill="#fff7fa"/>
+    <rect x="812" y="314" width="260" height="418" fill="#dd4e28"/>
+  </g>
+  <rect x="170" y="390" width="176" height="136" fill="#fad2e1" stroke="#770523" stroke-width="12"/>
+  <rect x="512" y="322" width="176" height="136" fill="#d0d996" stroke="#770523" stroke-width="12"/>
+  <rect x="854" y="390" width="176" height="136" fill="#fad2e1" stroke="#770523" stroke-width="12"/>
+  <text x="180" y="482" fill="#770523" font-family="Arial Black, Arial" font-size="46">NO.1</text>
+  <text x="522" y="414" fill="#770523" font-family="Arial Black, Arial" font-size="46">NO.2</text>
+  <text x="864" y="482" fill="#770523" font-family="Arial Black, Arial" font-size="46">NO.3</text>
+  <g fill="#770523">
+    <rect x="168" y="602" width="180" height="28"/>
+    <rect x="512" y="530" width="180" height="28"/>
+    <rect x="854" y="602" width="180" height="28"/>
+  </g>
+</svg>

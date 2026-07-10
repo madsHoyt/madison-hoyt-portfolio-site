@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">After Hours editorial preview</title>
+  <desc id="desc">Editorial poster composition with oversized text and bold abstract shapes.</desc>
+  <rect width="1200" height="900" fill="#26010c"/>
+  <rect x="80" y="70" width="450" height="760" fill="#fad2e1" stroke="#770523" stroke-width="16"/>
+  <rect x="670" y="70" width="450" height="760" fill="#d81a67" stroke="#fad2e1" stroke-width="16"/>
+  <circle cx="528" cy="448" r="212" fill="#dd4e28" stroke="#fad2e1" stroke-width="16"/>
+  <text x="122" y="240" fill="#770523" font-family="Arial Black, Arial" font-size="108">AFTER</text>
+  <text x="710" y="680" fill="#fad2e1" font-family="Arial Black, Arial" font-size="104">HOURS</text>
+  <rect x="140" y="594" width="288" height="44" fill="#d0d996"/>
+  <rect x="742" y="222" width="270" height="44" fill="#d0d996"/>
+  <path d="M486 330 668 460 486 590z" fill="#fad2e1"/>
+</svg>
